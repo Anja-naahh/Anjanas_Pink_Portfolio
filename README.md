@@ -65,9 +65,8 @@ public/
 
 ---
 
-## 🚀 Running Locally
  
- ![This is how it looks.. Something wrong on your end if it doesnt..not my fault 😤](image.png)
+ ![This is how it looks.. Something wrong on your end if it doesn't..not my fault 😤](image.png)
 
 ---
 
