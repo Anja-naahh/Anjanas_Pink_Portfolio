@@ -1,4 +1,4 @@
-# ✨ Anjana's Pink Portfolio
+#  Anjana's Pink Portfolio
 
 An interactive storybook-style developer portfolio built with React, Framer Motion, and pure chaos-driven creativity.
 
@@ -6,24 +6,24 @@ Instead of scrolling through boring sections, visitors explore a hand-painted ro
 
 ---
 
-## 🌸 Live Website
+##  Live Website
 
-🌐 https://anjanaspinkportfolio.vercel.app
+ https://anjanaspinkportfolio.vercel.app
 
 ---
 
-## 🎨 Features
+##  Features
 
-* 🖼️ Handcrafted immersive room UI
-* ✨ Glowing interactive objects
-* 🎵 Ambient background music
-* 📱 Mobile responsive experience
-* 🧠 Dialogue-style storytelling
-* 🗂️ Interactive project exploration
-* 📜 Animated certifications drawer
-* 🌆 Dynamic aesthetic environment
-* 🌸 Fully custom pink-themed design
-* 🎮 Game-inspired portfolio navigation
+ Handcrafted immersive room UI
+ Glowing interactive objects
+ Ambient background music
+ Mobile responsive experience
+ Dialogue-style storytelling
+ Interactive project exploration
+ Animated certifications drawer
+ Dynamic aesthetic environment
+ Fully custom pink-themed design
+ Game-inspired portfolio navigation
 
 ---
 
@@ -35,9 +35,7 @@ Instead of scrolling through boring sections, visitors explore a hand-painted ro
 * CSS
 * Vercel
 
----
-
-## 💡 Inspiration
+## Inspiration
 
 I wanted my portfolio to feel less like a website and more like stepping into someone's little world.
 
@@ -46,9 +44,7 @@ I wanted mine to show personality.
 
 The room, paintings, glow effects, music, and interactions are all designed to make the visitor curious enough to explore.
 
----
-
-## 📂 Project Structure
+## Project Structure
 
 ```bash
 src/
@@ -63,14 +59,12 @@ public/
  └── audio/
 ```
 
----
 
- 
  ![This is how it looks.. Something wrong on your end if it doesn't..not my fault 😤](image.png)
-
+This is how it looks.. Something wrong on your end if it doesn't..not my fault 😤
 ---
 
-## 🌸 Special Notes
+##  Special Notes
 
 * Optimized mainly for modern browsers
 * Designed with a cinematic/artistic approach rather than traditional UI patterns
@@ -78,7 +72,7 @@ public/
 
 ---
 
-## 💌 Creator
+## Creator
 
 Made with way too many late nights, debugging sessions, and emotional attachment to pink gradients.
 
