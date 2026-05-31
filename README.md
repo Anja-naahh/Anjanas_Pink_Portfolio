@@ -4,13 +4,11 @@ An interactive storybook-style developer portfolio built with React, Framer Moti
 
 Instead of scrolling through boring sections, visitors explore a hand-painted room filled with glowing interactive objects, hidden interactions, ambient music, animated transitions, and personal storytelling.
 
----
 
 ##  Live Website
 
  https://anjanaspinkportfolio.vercel.app
 
----
 
 ##  Features
 
@@ -24,8 +22,6 @@ Instead of scrolling through boring sections, visitors explore a hand-painted ro
  Dynamic aesthetic environment
  Fully custom pink-themed design
  Game-inspired portfolio navigation
-
----
 
 ## 🛠️ Built With
 
@@ -61,7 +57,8 @@ public/
 
 
  ![This is how it looks.. Something wrong on your end if it doesn't..not my fault 😤](image.png)
-This is how it looks.. Something wrong on your end if it doesn't..not my fault 😤
+
+    This is how it looks.. Something wrong on your end if it doesn't..not my fault 😤
 ---
 
 ##  Special Notes
